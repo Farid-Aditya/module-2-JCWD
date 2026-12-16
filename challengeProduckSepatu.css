@@ -1,0 +1,20 @@
+#sepatuu{
+  height: 100vh;
+  display:grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 1fr 1fr ;
+  gap : 10px;
+}
+
+#sepatuu > div:nth-child(odd) {
+  background-color: #FFFDD0;
+  display: flex;
+  align-items: flex-end; /* dorong ke bawah */
+
+}
+
+#sepatuu > div:nth-child(even){
+  background-color: #FFFDD0;
+  display: flex;
+  align-items: flex-end;
+}
